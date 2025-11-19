@@ -28,7 +28,6 @@
           </div>
         </div>
 
-        <!-- UPDATED BUTTON SECTION -->
         <div class="space-y-4">
           <button id="emailBtn" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 px-6 rounded-lg font-medium transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2">
             <i data-feather="mail" class="w-5 h-5"></i>
@@ -39,11 +38,11 @@
             Chat on WhatsApp
           </button>
         </div>
-        <!-- END UPDATED BUTTON SECTION -->
 
-        <div class="bg-gray-50 px-8 py-4 text-center text-sm text-gray-500"></div>
+        <div class="mt-6 border-t pt-4 text-center text-sm text-gray-500">
+          <p>Our average response time is under 30 minutes</p>
+        </div>
       </div>
-      <div class="bg-gray-50 px-8 py-4 text-center text-sm text-gray-500"></div>
     </div>
   </main>
 
@@ -53,8 +52,8 @@
       <h2 class="text-xl font-semibold text-gray-800 mb-4">Submit Support Request</h2>
       <form id="contactForm" class="space-y-3">
         <input type="text" id="brandName" placeholder="Brand Name" required class="w-full border rounded-lg p-2">
-        <input type="text" id="ticketId" value="f0b1a2c3-4d5e" readonly class="w-full border rounded-lg p-2 bg-gray-100">
-        <input type="url" id="storeUrl" placeholder="https://yourstore.myshopify.com" required class="w-full border rounded-lg p-2">
+        <input type="text" id="ticketId" placeholder="Enter your ticket ID" class="w-full border rounded-lg p-2">
+<input type="url" id="storeUrl" placeholder="https://yourstore.myshopify.com" required class="w-full border rounded-lg p-2">
         <input type="text" id="location" placeholder="Location of Operation" required class="w-full border rounded-lg p-2">
         <textarea id="issue" placeholder="Short Note About the Issue" required class="w-full border rounded-lg p-2 h-24"></textarea>
         <div class="flex justify-end gap-2 pt-2">
@@ -64,7 +63,6 @@
       </form>
     </div>
   </div>
-  <!-- END MODAL FORM -->
 
   <custom-footer></custom-footer>
 
@@ -124,5 +122,6 @@
       contactForm.reset();
     });
   </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
 </body>
 </html>
